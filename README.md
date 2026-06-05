@@ -187,6 +187,10 @@ We provide more examples for how to fine-tune and run inference with our models 
 - [ALOHA Real](examples/aloha_real)
 - [UR5](examples/ur5)
 
+## Effect TypeScript Agent Runtime (branch `ts`)
+
+The `ts` branch adds a Bun monorepo with an Effect-based agent backbone for robot control loops. TypeScript owns orchestration (LangGraph-style `perceive → plan → act` graphs, episode runners, Effect Schema contracts) while Python keeps VLA inference via the existing WebSocket policy server. Start a policy server with `uv run scripts/serve_policy.py --env=ALOHA`, then run the mock-world control loop with `bun install && bun run apps/aloha-loop/src/main.ts -- --host localhost --port 8000 --horizon 10`. Packages live under `packages/agent-*` and `apps/aloha-loop`.
+
 ## PyTorch Support
 
 openpi now provides PyTorch implementations of π₀ and π₀.₅ models alongside the original JAX versions! The PyTorch implementation has been validated on the LIBERO benchmark (both inference and finetuning). A few features are currently not supported (this may change in the future):

@@ -1,0 +1,20 @@
+{
+  "name": "openpi",
+  "private": true,
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "lint": "oxlint packages apps",
+    "fmt": "oxfmt packages apps"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "oxfmt": "^0.16.0",
+    "oxlint": "^1.16.0",
+    "turbo": "^2.5.4",
+    "typescript": "^5.8.3"
+  },
+  "packageManager": "bun@1.2.18"
+}

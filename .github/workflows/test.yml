@@ -29,3 +29,21 @@ jobs:
 
       - name: Run tests
         run: uv run pytest --strict-markers -m "not manual"
+
+  run_ts_tests:
+    name: Run TypeScript Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Typecheck
+        run: bun run typecheck
+
+      - name: Test
+        run: bun run test

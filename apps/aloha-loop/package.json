@@ -1,0 +1,16 @@
+{
+  "name": "@openpi/aloha-loop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/main.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "bun test src"
+  },
+  "dependencies": {
+    "@effect/platform-bun": "^0.90.0",
+    "@openpi/agent-runtime": "workspace:*",
+    "effect": "^3.16.5"
+  }
+}

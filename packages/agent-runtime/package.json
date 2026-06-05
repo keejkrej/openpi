@@ -1,0 +1,21 @@
+{
+  "name": "@openpi/agent-runtime",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit false --outDir dist",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "bun test src"
+  },
+  "dependencies": {
+    "@openpi/agent-core": "workspace:*",
+    "@openpi/agent-domain": "workspace:*",
+    "@openpi/agent-inference": "workspace:*",
+    "@openpi/agent-robotics": "workspace:*",
+    "effect": "^3.16.5"
+  }
+}

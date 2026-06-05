@@ -1,0 +1,19 @@
+{
+  "name": "@openpi/agent-inference",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit false --outDir dist",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "bun test src"
+  },
+  "dependencies": {
+    "@msgpack/msgpack": "^3.1.2",
+    "@openpi/agent-domain": "workspace:*",
+    "effect": "^3.16.5"
+  }
+}
